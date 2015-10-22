@@ -1,4 +1,4 @@
-As per my Answer here: How to remove a directory in my GitHub repository?    
+As per my Answer here: [How to remove a directory in my GitHub repository?](http://stackoverflow.com/questions/6313126/how-to-remove-a-directory-in-my-github-repository)        
 
 To remove folder/directory or file only from git repository and not from the local try 3 simple steps.    
 
