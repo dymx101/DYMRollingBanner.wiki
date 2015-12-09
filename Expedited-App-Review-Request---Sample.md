@@ -9,4 +9,19 @@ Just found two critical bugs:
 Fortunately, this two annoying bugs have been killed in the latest uploaded binary file, so...please understand the new version will improve the user experience tremendously and thank you in advance to make it happen.    
 
 Have a good day,    
-Yiming Dong    
+Yiming Dong 
+
+
+###Success Response   
+
+Hello Yiming,
+
+Thank you for contacting App Store Review to request an expedited review. We have made a one-time exception and will proceed with an expedited review of 'App Name'.    
+
+If your app is rejected during this review, it is not necessary to request another Expedited Review when you resubmit. Once you revise and resubmit your binary (or metadata, in the case of a Metadata Rejection), your app will be automatically returned to the expedite queue.    
+
+We understand that situations can arise which require more immediate attention and have developed the Expedited Review Process for such situations. We want to remind you that expedited reviews cannot be guaranteed and are provided on a limited basis. Therefore, we may not be able to accommodate additional requests in the future.    
+
+Best Regards,   
+
+App Store Review    
