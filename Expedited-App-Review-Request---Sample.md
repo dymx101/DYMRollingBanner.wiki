@@ -24,4 +24,8 @@ We understand that situations can arise which require more immediate attention a
 
 Best Regards,   
 
-App Store Review    
+App Store Review  
+
+
+### Another
+The latest version of my app can neither be downloaded or updated, when the download progress finished, the app just vanished from the spring board, tried several times and no luck... the results are the same.  I'm not sure if the issue is related to my uploaded binary package or anything else. Please kindly have a look and if it's because of my side please approve my expedited request. Thank you!  
